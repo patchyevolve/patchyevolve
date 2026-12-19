@@ -1,34 +1,20 @@
-<img src="assets/profile-banner.svg" width="100%" alt="patchyevolve — systems, security, networking"/>
+<img src="assets/profile-banner.svg?v=3" width="100%" alt="patchyevolve — systems, security, networking"/>
 
-Building software close to the machine: kernels, network services, defensive tooling and runtime infrastructure.
+Building kernels, network services, defensive tooling and runtime infrastructure.
 
-<img src="assets/profile-focus.svg" width="100%" alt="Engineering focus and technical stack"/>
+<img src="assets/v3/focus.svg" width="100%" alt="Engineering focus and technology stack"/>
 
-## Activity
+### Featured projects
 
-<div align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=patchyevolve&amp;show_icons=true&amp;theme=github_dark&amp;title_color=56f49b&amp;icon_color=56f49b&amp;hide_rank=true" alt="GitHub statistics"/>
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patchyevolve&amp;layout=compact&amp;theme=github_dark&amp;title_color=56f49b" alt="Repository language distribution"/>
-</div>
+[![TRY1 OS: Kernel · memory · networking](assets/v3/LAYEREDOS-TRYOUT1.svg)](https://github.com/patchyevolve/LAYEREDOS-TRYOUT1)
+[![Forge: Plugin runtime · HTTP / gRPC](assets/v3/forge-backend-ENVIORNMENT.svg)](https://github.com/patchyevolve/forge-backend-ENVIORNMENT)
+[![LIVEWALLIE: Reactive GNOME wallpaper](assets/v3/LIVEWALLIE.svg)](https://github.com/patchyevolve/LIVEWALLIE)
+[![Checkout Radar: Checkout auditing tooling](assets/v3/CheckOutRadar.svg)](https://github.com/patchyevolve/CheckOutRadar)
+[![mapit: Code intelligence · call graphs](assets/v3/mapit.svg)](https://github.com/patchyevolve/mapit)
+[![Systems Portfolio: Low-level systems from scratch](assets/v3/sys-portfolio.svg)](https://github.com/patchyevolve/sys-portfolio)
+
+### Contribution activity
 
 <img width="100%" src="https://raw.githubusercontent.com/patchyevolve/patchyevolve/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution history"/>
 
-## Selected engineering projects
-
-[![Systems Portfolio — Memory allocator · RTOS · VM](assets/cards/sys-portfolio.svg)](https://github.com/patchyevolve/sys-portfolio)
-
-[![mapit — Symbol and dependency graphs](assets/cards/mapit.svg)](https://github.com/patchyevolve/mapit)
-
-[![Unix Shell — Pipelines · processes · redirection](assets/cards/codecrafters-shell-cpp.svg)](https://github.com/patchyevolve/codecrafters-shell-cpp)
-
-[![AI-IDS — Network intrusion detection research](assets/cards/AI-IDS-pipeline.svg)](https://github.com/patchyevolve/AI-IDS-pipeline)
-
-[![LIVEWALLIE — Reactive GNOME desktop visuals](assets/cards/LIVEWALLIE.svg)](https://github.com/patchyevolve/LIVEWALLIE)
-
-[![PQCOMM — Secure communications research](assets/cards/PQCOMM.svg)](https://github.com/patchyevolve/PQCOMM)
-
-[![SIM-freak — N-body simulation and GPU rendering](assets/cards/SIM-freak.svg)](https://github.com/patchyevolve/SIM-freak)
-
-[![ZT-SDX — Zero-trust document exchange](assets/cards/zt_SDX_.svg)](https://github.com/patchyevolve/zt_SDX_)
-
-**`build(); learn(); break(); fix(); repeat();`**
+[Explore all repositories](https://github.com/patchyevolve?tab=repositories)
