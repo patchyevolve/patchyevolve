@@ -1,22 +1,14 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg?v=3" width="100%" alt="patchyevolve — systems, security, networking"/>
+<img src="assets/profile-banner.svg?v=4" width="100%" alt="patchyevolve — systems, security, networking"/>
 
 **Computer science student building kernels, network services, defensive tooling and runtime infrastructure.**
 
-<sub>Open to systems software engineering internships · 2027 cycle</sub>
+</div>
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-ishandaksh1000@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=3ddc97)](mailto:ishandaksh1000@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-patchyevolve-0d1117?style=flat-square&logo=github&logoColor=3ddc97)](https://github.com/patchyevolve)
-[![Repositories](https://img.shields.io/badge/Repositories-39-0d1117?style=flat-square&logo=git&logoColor=3ddc97)](https://github.com/patchyevolve?tab=repositories)
-
-</div>
-
----
-
-## About
+<img src="assets/v4/header-about.svg" width="100%" alt="About"/>
 
 I work close to the metal. I like understanding a system by building it from scratch, then hardening it until it holds up under failure.
 
@@ -25,82 +17,34 @@ I work close to the metal. I like understanding a system by building it from scr
 - **Security:** intrusion detection, zero-trust document exchange and endpoint tooling
 - **Tooling:** static analysis and code-intelligence tools that make large codebases easier to reason about
 
-<img src="assets/v3/focus.svg" width="100%" alt="Engineering focus and technology stack"/>
+<img src="assets/v3/focus.svg?v=2" width="100%" alt="Engineering focus and technology stack"/>
 
----
+<br/>
 
-## Featured projects
+<img src="assets/v4/header-how.svg" width="100%" alt="How I work"/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/LAYEREDOS-TRYOUT1">TRY1 OS</a></h4>
-      <sub><code>C</code> · <code>Assembly</code> · <code>QEMU</code></sub><br/>
-      Hobby x86-64 operating system kernel with memory management and networking.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/forge-backend-ENVIORNMENT">Forge</a></h4>
-      <sub><code>Rust</code> · <code>HTTP</code> · <code>gRPC</code></sub><br/>
-      Backend runtime that orchestrates plugin processes and handles auth, routing, rate limiting and lifecycle management.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/mapit">mapit</a></h4>
-      <sub><code>Rust</code> · <code>Static analysis</code></sub><br/>
-      Maps source code into an interactive call graph with execution traces, dependency structure and optional AI-powered analysis.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/AI-IDS-pipeline">AI-IDS-pipeline</a></h4>
-      <sub><code>Python</code> · <code>CNN/LSTM</code></sub><br/>
-      Co-evolutionary intrusion detection system with adversarial attack simulation and adaptive learning.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/zt_SDX_">zt_SDX_</a></h4>
-      <sub><code>Python</code> · <code>Zero Trust</code></sub><br/>
-      Secure document exchange with encrypted storage, adaptive access control, DLP, MFA and tamper-evident auditing.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/SIM-freak">SIM-freak</a></h4>
-      <sub><code>C++20</code> · <code>OpenGL</code></sub><br/>
-      N-body gravitational simulation engine with stellar evolution, relativistic effects and real-time visualization.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/LIVEWALLIE">LIVEWALLIE</a></h4>
-      <sub><code>Linux</code> · <code>GNOME</code></sub><br/>
-      Reactive GNOME live wallpaper driven by system telemetry and audio.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/patchyevolve/ForgeCore">ForgeCore</a></h4>
-      <sub><code>Python</code> · <code>AI agents</code></sub><br/>
-      AI code-generation engine using planner–critic agents, structural validation and transactional rollback.
-    </td>
-  </tr>
-</table>
+<img src="assets/v4/workflow.svg" width="100%" alt="A loop of five steps: build, learn, break, fix, repeat"/>
 
-<sub>More low-level work lives in [sys-portfolio](https://github.com/patchyevolve/sys-portfolio) and [CheckOutRadar](https://github.com/patchyevolve/CheckOutRadar).</sub>
+<br/>
 
----
+<img src="assets/v4/header-projects.svg" width="100%" alt="Featured projects"/>
 
-## Tech stack
+<p align="center">
+  <a href="https://github.com/patchyevolve/LAYEREDOS-TRYOUT1"><img src="assets/v4/card-try1os.svg" width="49%" alt="TRY1 OS: x86-64 hobby kernel in C and assembly"/></a>
+  <a href="https://github.com/patchyevolve/forge-backend-ENVIORNMENT"><img src="assets/v4/card-forge.svg" width="49%" alt="Forge: Rust plugin runtime with HTTP and gRPC"/></a>
+  <a href="https://github.com/patchyevolve/mapit"><img src="assets/v4/card-mapit.svg" width="49%" alt="mapit: code intelligence and call graphs in Rust"/></a>
+  <a href="https://github.com/patchyevolve/AI-IDS-pipeline"><img src="assets/v4/card-ids.svg" width="49%" alt="AI-IDS-pipeline: co-evolutionary intrusion detection"/></a>
+  <a href="https://github.com/patchyevolve/zt_SDX_"><img src="assets/v4/card-ztsdx.svg" width="49%" alt="zt_SDX_: zero-trust document exchange"/></a>
+  <a href="https://github.com/patchyevolve/SIM-freak"><img src="assets/v4/card-simfreak.svg" width="49%" alt="SIM-freak: C++20 N-body simulation engine"/></a>
+  <a href="https://github.com/patchyevolve/LIVEWALLIE"><img src="assets/v4/card-livewallie.svg" width="49%" alt="LIVEWALLIE: reactive GNOME wallpaper"/></a>
+  <a href="https://github.com/patchyevolve/ForgeCore"><img src="assets/v4/card-forgecore.svg" width="49%" alt="ForgeCore: AI code-generation engine"/></a>
+</p>
 
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![Rust](https://img.shields.io/badge/Rust-0d1117?style=for-the-badge&logo=rust&logoColor=DEA584)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Assembly](https://img.shields.io/badge/Assembly-0d1117?style=for-the-badge&logo=gnubash&logoColor=3ddc97)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![QEMU](https://img.shields.io/badge/QEMU-0d1117?style=for-the-badge&logo=qemu&logoColor=FF6600)
+<p align="center"><sub>More low-level work: <a href="https://github.com/patchyevolve/sys-portfolio">sys-portfolio</a> · <a href="https://github.com/patchyevolve/CheckOutRadar">CheckOutRadar</a> · <a href="https://github.com/patchyevolve?tab=repositories">all repositories</a></sub></p>
 
----
+<br/>
 
-## Contribution activity
+<img src="assets/v4/header-activity.svg" width="100%" alt="Activity"/>
 
 <div align="center">
   <picture>
@@ -109,8 +53,16 @@ I work close to the metal. I like understanding a system by building it from scr
   </picture>
 </div>
 
-<div align="center">
+<br/>
 
-[Explore all repositories →](https://github.com/patchyevolve?tab=repositories)
+<img src="assets/v4/header-connect.svg" width="100%" alt="Get in touch"/>
 
-</div>
+<img src="assets/v4/connect.svg" width="100%" alt="Open to systems software engineering internships, 2027 cycle"/>
+
+<p align="center">
+  <a href="mailto:ishandaksh1000@gmail.com"><img src="assets/v4/pill-email.svg" height="44" alt="Email ishandaksh1000@gmail.com"/></a>
+  &nbsp;
+  <a href="https://github.com/patchyevolve"><img src="assets/v4/pill-github.svg" height="44" alt="GitHub patchyevolve"/></a>
+</p>
+
+<img src="assets/v4/footer.svg" width="100%" alt="patchyevolve — build, learn, break, fix, repeat"/>
